@@ -8,6 +8,6 @@ import com.farmacia.model.Categoria;
 
 public interface CategoriaRepository extends JpaRepository<Categoria, Long> {
 
-	public List<Categoria> findAllByDescriptionContainingIgnoreCase(String descricao);
+	public List<Categoria> findAllByDescriptionContainingIgnoreCase(String description);
 
 }
